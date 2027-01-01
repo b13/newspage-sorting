@@ -3,7 +3,12 @@
   "type": "typo3-cms-extension",
   "license": ["GPL-2.0-or-later"],
   "description": "Adds automatic sorting of news pages by date in the backend.",
-  "homepage": "https://b13.com",
+  "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=newspage-sorting",
+  "support": {
+    "docs": "https://github.com/b13/newspage-sorting#readme",
+    "issues": "https://github.com/b13/newspage-sorting/issues",
+    "source": "https://github.com/b13/newspage-sorting"
+  },
   "require": {
     "php": "^8.1",
     "typo3/cms-core": "^12.4 || ^13.4",
